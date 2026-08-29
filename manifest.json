@@ -1,0 +1,26 @@
+{
+  "name": "Vibración Estereo",
+  "short_name": "Vibración Estereo",
+  "description": "Vibración Estereo - Conecta tus sentidos. Radio online en vivo.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#521498",
+  "theme_color": "#521498",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/tPQsrZbH/logo-radio.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/tPQsrZbH/logo-radio.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ]
+}
